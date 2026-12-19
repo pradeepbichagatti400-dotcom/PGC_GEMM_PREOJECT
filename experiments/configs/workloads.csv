@@ -1,0 +1,17 @@
+workload_id,M,N,K,category
+W01,128,128,128,small_square
+W02,256,256,256,medium_square
+W03,512,512,512,large_square
+W04,1024,1024,1024,very_large_square
+W05,128,128,64,attention_qkt
+W06,512,512,64,attention_qkt
+W07,1024,1024,64,attention_qkt
+W08,512,64,512,attention_av
+W09,1024,64,1024,attention_av
+W10,128,2048,512,ffn_projection
+W11,512,2048,512,ffn_projection
+W12,1024,4096,1024,ffn_projection
+W13,1,2048,512,decode_style
+W14,8,2048,512,decode_style
+W15,32,4096,1024,decode_style
+W16,1,4096,1024,decode_style

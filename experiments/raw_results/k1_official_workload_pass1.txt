@@ -1,0 +1,261 @@
+K1 OFFICIAL WORKLOAD PASS 1 
+Date: Sat 12/19/2026 13:07:34.50 
+Iterations: 100 
+Warmup launches: 10 
+ 
+---------------------------------------- 
+Workload W01: M=128 N=128 K=128 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00890656 ms
+GFLOPS: 470.92300408
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W02: M=256 N=256 K=256 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02920128 ms
+GFLOPS: 1149.07400038
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W03: M=512 N=512 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18435360 ms
+GFLOPS: 1456.09008366
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W04: M=1024 N=1024 K=1024 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39340830 ms
+GFLOPS: 1541.17328734
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W05: M=128 N=128 K=64 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00823584 ms
+GFLOPS: 254.63728869
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W06: M=512 N=512 K=64 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02689376 ms
+GFLOPS: 1247.66602889
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W07: M=1024 N=1024 K=64 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09476832 ms
+GFLOPS: 1416.27205954
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W08: M=512 N=64 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03071072 ms
+GFLOPS: 1092.59667253
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W09: M=1024 N=64 K=1024 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.10844064 ms
+GFLOPS: 1237.70692413
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W10: M=128 N=2048 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18824287 ms
+GFLOPS: 1426.00598598
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W11: M=512 N=2048 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.72046751 ms
+GFLOPS: 1490.34038637
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W12: M=1024 N=4096 K=1024 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.61052132 ms
+GFLOPS: 1531.04036281
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W13: M=1 N=2048 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02396576 ms
+GFLOPS: 87.50617839
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W14: M=8 N=2048 K=512 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01754336 ms
+GFLOPS: 956.32851602
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W15: M=32 N=4096 K=1024 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.19260800 ms
+GFLOPS: 1393.68799637
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 
+---------------------------------------- 
+Workload W16: M=1 N=4096 K=1024 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04133856 ms
+GFLOPS: 202.92453714
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+RUNNER_STATUS: COMPLETED 
+ 

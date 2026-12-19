@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+*.pdb
+
+# CUDA build artifacts
+*.cubin
+*.ptx
+*.fatbin
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+~$*
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+
+# Git should track project documentation, source,
+# configuration and benchmark result files.

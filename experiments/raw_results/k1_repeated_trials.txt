@@ -1,0 +1,1125 @@
+ 
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00914784 ms
+GFLOPS: 458.50208868
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00952608 ms
+GFLOPS: 440.29697537
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00920864 ms
+GFLOPS: 455.47485426
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00919968 ms
+GFLOPS: 455.91847519
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 128
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00955936 ms
+GFLOPS: 438.76408609
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02898656 ms
+GFLOPS: 1157.58592765
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02900992 ms
+GFLOPS: 1156.65373937
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02939680 ms
+GFLOPS: 1141.43143573
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02903584 ms
+GFLOPS: 1155.62118361
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 256, N = 256, K = 256
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02925728 ms
+GFLOPS: 1146.87459454
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18397248 ms
+GFLOPS: 1459.10659597
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18447807 ms
+GFLOPS: 1455.10764355
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18408257 ms
+GFLOPS: 1458.23398362
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18398337 ms
+GFLOPS: 1459.02020946
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18370368 ms
+GFLOPS: 1461.24161498
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39292216 ms
+GFLOPS: 1541.71116307
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39160264 ms
+GFLOPS: 1543.17302468
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39081538 ms
+GFLOPS: 1544.04652346
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39198589 ms
+GFLOPS: 1542.74814020
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 1.39207804 ms
+GFLOPS: 1542.64601780
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00736224 ms
+GFLOPS: 284.85243644
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00732128 ms
+GFLOPS: 286.44606921
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00790720 ms
+GFLOPS: 265.22056943
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00835296 ms
+GFLOPS: 251.06694134
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 128, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.00719168 ms
+GFLOPS: 291.60808426
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02669568 ms
+GFLOPS: 1256.92367302
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02671328 ms
+GFLOPS: 1256.09554465
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02667680 ms
+GFLOPS: 1257.81322616
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02684768 ms
+GFLOPS: 1249.80754538
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 512, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02669984 ms
+GFLOPS: 1256.72778245
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09432032 ms
+GFLOPS: 1422.99907994
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09439648 ms
+GFLOPS: 1421.85099289
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09431904 ms
+GFLOPS: 1423.01841403
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09437376 ms
+GFLOPS: 1422.19324833
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 1024, K = 64
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.09439168 ms
+GFLOPS: 1421.92326927
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03101408 ms
+GFLOPS: 1081.90966281
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03071904 ms
+GFLOPS: 1092.30080243
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03069600 ms
+GFLOPS: 1093.12063500
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03068128 ms
+GFLOPS: 1093.64510025
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 64, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.03074880 ms
+GFLOPS: 1091.24364553
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.10864640 ms
+GFLOPS: 1235.36286212
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.10844928 ms
+GFLOPS: 1237.60828726
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.11438592 ms
+GFLOPS: 1173.37632640
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.10849536 ms
+GFLOPS: 1237.08263098
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 64, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.10855360 ms
+GFLOPS: 1236.41891131
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18803775 ms
+GFLOPS: 1427.56149532
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18804672 ms
+GFLOPS: 1427.49339555
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18798113 ms
+GFLOPS: 1427.99151099
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18799360 ms
+GFLOPS: 1427.89677214
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 128, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.18820256 ms
+GFLOPS: 1426.31139595
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.72048867 ms
+GFLOPS: 1490.29661735
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.75291038 ms
+GFLOPS: 1426.12169895
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.72026235 ms
+GFLOPS: 1490.76489422
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.72037154 ms
+GFLOPS: 1490.53892037
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 512, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.72014976 ms
+GFLOPS: 1490.99797068
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.61403704 ms
+GFLOPS: 1530.08156796
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.61171198 ms
+GFLOPS: 1530.71551503
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.60871315 ms
+GFLOPS: 1531.53394767
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.60614300 ms
+GFLOPS: 1532.23608379
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1024, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 5.60258675 ms
+GFLOPS: 1533.20867326
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01500192 ms
+GFLOPS: 139.79223944
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01631104 ms
+GFLOPS: 128.57254847
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01868192 ms
+GFLOPS: 112.25570442
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01655232 ms
+GFLOPS: 126.69837410
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01686144 ms
+GFLOPS: 124.37561226
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01752064 ms
+GFLOPS: 957.56867081
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02095552 ms
+GFLOPS: 800.61082710
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.02153696 ms
+GFLOPS: 778.99643529
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01754720 ms
+GFLOPS: 956.11929399
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 8, N = 2048, K = 512
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.01749824 ms
+GFLOPS: 958.79449133
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.19252224 ms
+GFLOPS: 1394.30879406
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.19258720 ms
+GFLOPS: 1393.83853352
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.20048416 ms
+GFLOPS: 1338.93600642
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.19274080 ms
+GFLOPS: 1392.72774000
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 32, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.19258335 ms
+GFLOPS: 1393.86635842
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04153824 ms
+GFLOPS: 201.94905460
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04141184 ms
+GFLOPS: 202.56545269
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04165952 ms
+GFLOPS: 201.36111592
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04176160 ms
+GFLOPS: 200.86893472
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+STATUS: PASS
+
+====================================
+ K1: NAIVE FP32 CUDA GEMM
+====================================
+M = 1, N = 4096, K = 1024
+Iterations = 100
+
+--- RESULTS ---
+Average GPU time: 0.04122944 ms
+GFLOPS: 203.46161382
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+STATUS: PASS
+
+
+TOTAL TRIALS: 80
+PASSED: 80
+FAILED: 0
