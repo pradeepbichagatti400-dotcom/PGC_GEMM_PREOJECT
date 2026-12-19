@@ -1,0 +1,960 @@
+===== Trial 1 - W01: M=128 N=128 K=128 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01362912 ms
+GFLOPS: 307.74575040
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 1 - W02: M=256 N=256 K=256 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02182624 ms
+GFLOPS: 1537.34359232
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== Trial 1 - W03: M=512 N=512 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.11924896 ms
+GFLOPS: 2251.05063590
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+===== Trial 1 - W04: M=1024 N=1024 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.86885917 ms
+GFLOPS: 2471.61302721
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+===== Trial 1 - W05: M=128 N=128 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00683136 ms
+GFLOPS: 306.98894287
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== Trial 1 - W06: M=512 N=512 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.01848960 ms
+GFLOPS: 1814.77317091
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 1 - W07: M=1024 N=1024 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05970048 ms
+GFLOPS: 2248.18515349
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+===== Trial 1 - W08: M=512 N=64 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02281600 ms
+GFLOPS: 1470.65354380
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 1 - W09: M=1024 N=64 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07173216 ms
+GFLOPS: 1871.09569159
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+===== Trial 1 - W10: M=128 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.11915904 ms
+GFLOPS: 2252.74934754
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 1 - W11: M=512 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.43443424 ms
+GFLOPS: 2471.58657688
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 1 - W12: M=1024 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.44117093 ms
+GFLOPS: 2496.22432730
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 1 - W13: M=1 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02276288 ms
+GFLOPS: 92.13034664
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+===== Trial 1 - W14: M=8 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02284032 ms
+GFLOPS: 734.54379004
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+===== Trial 1 - W15: M=32 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.12920320 ms
+GFLOPS: 2077.62234444
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 1 - W16: M=1 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.06973440 ms
+GFLOPS: 120.29368230
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+===== Trial 2 - W01: M=128 N=128 K=128 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00853920 ms
+GFLOPS: 491.18232199
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 2 - W02: M=256 N=256 K=256 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053024 ms
+GFLOPS: 1634.39058689
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== Trial 2 - W03: M=512 N=512 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.11896256 ms
+GFLOPS: 2256.47000144
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+===== Trial 2 - W04: M=1024 N=1024 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.86935645 ms
+GFLOPS: 2470.19923710
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+===== Trial 2 - W05: M=128 N=128 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00748256 ms
+GFLOPS: 280.27197931
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== Trial 2 - W06: M=512 N=512 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.01848832 ms
+GFLOPS: 1814.89896015
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 2 - W07: M=1024 N=1024 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05943296 ms
+GFLOPS: 2258.30457773
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+===== Trial 2 - W08: M=512 N=64 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02262080 ms
+GFLOPS: 1483.34424308
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 2 - W09: M=1024 N=64 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07173664 ms
+GFLOPS: 1870.97870352
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+===== Trial 2 - W10: M=128 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.11888480 ms
+GFLOPS: 2257.94594254
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 2 - W11: M=512 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.43482047 ms
+GFLOPS: 2469.39114001
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 2 - W12: M=1024 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.43922400 ms
+GFLOPS: 2497.63742639
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 2 - W13: M=1 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02275744 ms
+GFLOPS: 92.15237291
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+===== Trial 2 - W14: M=8 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02260352 ms
+GFLOPS: 742.23910916
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+===== Trial 2 - W15: M=32 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.12938079 ms
+GFLOPS: 2074.77053636
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 2 - W16: M=1 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.06974144 ms
+GFLOPS: 120.28153797
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+===== Trial 3 - W01: M=128 N=128 K=128 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01315264 ms
+GFLOPS: 318.89445010
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 3 - W02: M=256 N=256 K=256 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053664 ms
+GFLOPS: 1633.88139280
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== Trial 3 - W03: M=512 N=512 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.11900032 ms
+GFLOPS: 2255.75400948
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+===== Trial 3 - W04: M=1024 N=1024 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.86958075 ms
+GFLOPS: 2469.56209487
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+===== Trial 3 - W05: M=128 N=128 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00735904 ms
+GFLOPS: 284.97630243
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== Trial 3 - W06: M=512 N=512 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.01849568 ms
+GFLOPS: 1814.17664089
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 3 - W07: M=1024 N=1024 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05967264 ms
+GFLOPS: 2249.23385958
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+===== Trial 3 - W08: M=512 N=64 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02262912 ms
+GFLOPS: 1482.79883650
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 3 - W09: M=1024 N=64 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07174432 ms
+GFLOPS: 1870.77857513
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+===== Trial 3 - W10: M=128 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.11891200 ms
+GFLOPS: 2257.42941939
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 3 - W11: M=512 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.43445888 ms
+GFLOPS: 2471.44636566
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 3 - W12: M=1024 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.43972158 ms
+GFLOPS: 2497.27612582
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 3 - W13: M=1 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02401152 ms
+GFLOPS: 87.33941476
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+===== Trial 3 - W14: M=8 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02275488 ms
+GFLOPS: 737.30189940
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+===== Trial 3 - W15: M=32 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.12923072 ms
+GFLOPS: 2077.17987035
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 3 - W16: M=1 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.06975488 ms
+GFLOPS: 120.25836130
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+===== Trial 4 - W01: M=128 N=128 K=128 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00921888 ms
+GFLOPS: 454.96893453
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 4 - W02: M=256 N=256 K=256 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057472 ms
+GFLOPS: 1630.85723937
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== Trial 4 - W03: M=512 N=512 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.11902432 ms
+GFLOPS: 2255.29919229
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+===== Trial 4 - W04: M=1024 N=1024 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.86941534 ms
+GFLOPS: 2470.03191946
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+===== Trial 4 - W05: M=128 N=128 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00709120 ms
+GFLOPS: 295.74007307
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== Trial 4 - W06: M=512 N=512 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.01849216 ms
+GFLOPS: 1814.52201029
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 4 - W07: M=1024 N=1024 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05944480 ms
+GFLOPS: 2257.85481584
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+===== Trial 4 - W08: M=512 N=64 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02262944 ms
+GFLOPS: 1482.77784386
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 4 - W09: M=1024 N=64 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07175744 ms
+GFLOPS: 1870.43631883
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+===== Trial 4 - W10: M=128 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.11910112 ms
+GFLOPS: 2253.84489620
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 4 - W11: M=512 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.43425983 ms
+GFLOPS: 2472.57919133
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 4 - W12: M=1024 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.44183373 ms
+GFLOPS: 2495.74362232
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 4 - W13: M=1 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02264416 ms
+GFLOPS: 92.61337010
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+===== Trial 4 - W14: M=8 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02266304 ms
+GFLOPS: 740.28973765
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+===== Trial 4 - W15: M=32 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.12935327 ms
+GFLOPS: 2075.21198448
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 4 - W16: M=1 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.06977664 ms
+GFLOPS: 120.22086588
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
+===== Trial 5 - W01: M=128 N=128 K=128 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00909216 ms
+GFLOPS: 461.30998560
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 5 - W02: M=256 N=256 K=256 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056288 ms
+GFLOPS: 1631.79634479
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== Trial 5 - W03: M=512 N=512 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.11900672 ms
+GFLOPS: 2255.63269755
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+===== Trial 5 - W04: M=1024 N=1024 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.86919039 ms
+GFLOPS: 2470.67116785
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+===== Trial 5 - W05: M=128 N=128 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00659424 ms
+GFLOPS: 318.02784498
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== Trial 5 - W06: M=512 N=512 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.01849664 ms
+GFLOPS: 1814.08255509
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+===== Trial 5 - W07: M=1024 N=1024 K=64 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05963008 ms
+GFLOPS: 2250.83926803
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+===== Trial 5 - W08: M=512 N=64 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02489504 ms
+GFLOPS: 1347.83601757
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 5 - W09: M=1024 N=64 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07175264 ms
+GFLOPS: 1870.56159109
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+===== Trial 5 - W10: M=128 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.11892032 ms
+GFLOPS: 2257.27158108
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 5 - W11: M=512 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.43446851 ms
+GFLOPS: 2471.39160792
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== Trial 5 - W12: M=1024 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.44574714 ms
+GFLOPS: 2492.90915738
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 5 - W13: M=1 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02257184 ms
+GFLOPS: 92.91010642
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+===== Trial 5 - W14: M=8 N=2048 K=512 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02258848 ms
+GFLOPS: 742.73327838
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+===== Trial 5 - W15: M=32 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.12937632 ms
+GFLOPS: 2074.84222604
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+===== Trial 5 - W16: M=1 N=4096 K=1024 ===== 
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.06973472 ms
+GFLOPS: 120.29312965
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS

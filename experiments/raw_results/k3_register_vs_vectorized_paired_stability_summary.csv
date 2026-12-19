@@ -1,0 +1,5 @@
+Workload,Dimensions,Paired_Trials,Register_Mean_ms,Vectorized_Mean_ms,Register_Median_ms,Vectorized_Median_ms,Register_CV_Percent,Vectorized_CV_Percent,Mean_Paired_Speedup,Median_Paired_Speedup,Geometric_Mean_Paired_Speedup,Median_Paired_Time_Reduction_Percent,Vectorized_Faster_Pairs,Register_Faster_Pairs,Wilcoxon_Statistic,Wilcoxon_P_Value,Significant_At_0_05
+W01,128x128x128,30,0.00951259,0.00955115,0.00904384,0.00901168,16.4707,15.714,1.0162,0.9838,0.9956,-1.65,13,17,209.0,0.640825,NO
+W02,256x256x256,30,0.02062055,0.02067333,0.02055968,0.02056144,0.6342,1.1074,0.9976,0.9999,0.9975,-0.01,14,16,223.5,0.853135,NO
+W05,128x128x64,30,0.00920967,0.00970918,0.00770928,0.0076168,29.0517,35.2742,1.0664,1.019,0.9662,1.85,16,14,220.0,0.80783,NO
+W08,512x64x512,30,0.02276524,0.02269901,0.0226056,0.02263152,1.9423,1.0103,1.003,0.9989,1.0028,-0.11,11,19,218.0,0.776569,NO

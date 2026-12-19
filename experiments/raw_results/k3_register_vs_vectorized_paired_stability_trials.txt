@@ -1,0 +1,2880 @@
+===== W01 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00914752 ms
+GFLOPS: 458.51814687
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 1 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00905920 ms
+GFLOPS: 462.98834010
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 2 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01380032 ms
+GFLOPS: 303.92804062
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00890208 ms
+GFLOPS: 471.15997966
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00867008 ms
+GFLOPS: 483.76765051
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 3 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00905760 ms
+GFLOPS: 463.07012634
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 4 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00796064 ms
+GFLOPS: 526.88025785
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00909536 ms
+GFLOPS: 461.14768271
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00886112 ms
+GFLOPS: 473.33791516
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 5 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00925440 ms
+GFLOPS: 453.22269859
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 6 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00874208 ms
+GFLOPS: 479.78329715
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00882560 ms
+GFLOPS: 475.24292173
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00832320 ms
+GFLOPS: 503.92925513
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 7 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00890944 ms
+GFLOPS: 470.77079550
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 8 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00924320 ms
+GFLOPS: 453.77187345
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00908288 ms
+GFLOPS: 461.78129178
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00920000 ms
+GFLOPS: 455.90259858
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 9 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01138912 ms
+GFLOPS: 368.27289251
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 10 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01303296 ms
+GFLOPS: 321.82283017
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01125728 ms
+GFLOPS: 372.58592885
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01215872 ms
+GFLOPS: 344.96260625
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 11 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00874912 ms
+GFLOPS: 479.39724567
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 12 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00888576 ms
+GFLOPS: 472.02536035
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01000768 ms
+GFLOPS: 419.10854717
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00898912 ms
+GFLOPS: 466.59784780
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 13 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01185344 ms
+GFLOPS: 353.84699246
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 14 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01078752 ms
+GFLOPS: 388.81075383
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00917888 ms
+GFLOPS: 456.95162704
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00940416 ms
+GFLOPS: 446.00516827
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 15 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00875136 ms
+GFLOPS: 479.27454831
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 16 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00928544 ms
+GFLOPS: 451.70763246
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00900480 ms
+GFLOPS: 465.78537707
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00935744 ms
+GFLOPS: 448.23198141
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 17 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00842368 ms
+GFLOPS: 497.91822352
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 18 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01286304 ms
+GFLOPS: 326.07408588
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00889184 ms
+GFLOPS: 471.70261946
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00820096 ms
+GFLOPS: 511.44059725
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 19 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00913568 ms
+GFLOPS: 459.11238951
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 20 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00865792 ms
+GFLOPS: 484.44706299
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00852736 ms
+GFLOPS: 491.86430933
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00923328 ms
+GFLOPS: 454.25937060
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 21 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00887328 ms
+GFLOPS: 472.68923497
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 22 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00848832 ms
+GFLOPS: 494.12652819
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00929152 ms
+GFLOPS: 451.41202360
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00887296 ms
+GFLOPS: 472.70630231
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 23 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00873440 ms
+GFLOPS: 480.20514466
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 24 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00836320 ms
+GFLOPS: 501.51907054
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00943328 ms
+GFLOPS: 444.62834763
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00867936 ms
+GFLOPS: 483.25036948
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 25 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00909056 ms
+GFLOPS: 461.39113263
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 26 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00877280 ms
+GFLOPS: 478.10324205
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00876352 ms
+GFLOPS: 478.60950594
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01484480 ms
+GFLOPS: 282.54364507
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 27 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00871424 ms
+GFLOPS: 481.31609626
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 28 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00917920 ms
+GFLOPS: 456.93567839
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01409760 ms
+GFLOPS: 297.51900518
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00859584 ms
+GFLOPS: 487.94579283
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 29 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00951072 ms
+GFLOPS: 441.00803456
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 VECTORIZED Trial 30 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00896576 ms
+GFLOPS: 467.81357253
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00847936 ms
+GFLOPS: 494.64867841
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W02 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053632 ms
+GFLOPS: 1633.90673382
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 1 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02121664 ms
+GFLOPS: 1581.51486788
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 2 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02075776 ms
+GFLOPS: 1616.47647057
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02106240 ms
+GFLOPS: 1593.09630878
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055136 ms
+GFLOPS: 1632.71107966
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 3 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055520 ms
+GFLOPS: 1632.40600480
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 4 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02073280 ms
+GFLOPS: 1618.42248620
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055680 ms
+GFLOPS: 1632.27894857
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055776 ms
+GFLOPS: 1632.20278348
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 5 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02114176 ms
+GFLOPS: 1587.11630057
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 6 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053856 ms
+GFLOPS: 1633.72862236
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053600 ms
+GFLOPS: 1633.93222383
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02071200 ms
+GFLOPS: 1620.04794292
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 7 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055744 ms
+GFLOPS: 1632.22822035
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 8 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055712 ms
+GFLOPS: 1632.25351012
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054176 ms
+GFLOPS: 1633.47396968
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055104 ms
+GFLOPS: 1632.73638439
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 9 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054464 ms
+GFLOPS: 1633.24501302
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 10 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054560 ms
+GFLOPS: 1633.16875775
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055104 ms
+GFLOPS: 1632.73638439
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02086144 ms
+GFLOPS: 1608.44279944
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 11 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057952 ms
+GFLOPS: 1630.47700032
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 12 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02145216 ms
+GFLOPS: 1564.15163491
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054944 ms
+GFLOPS: 1632.86351184
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02092576 ms
+GFLOPS: 1603.49882482
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 13 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054848 ms
+GFLOPS: 1632.93988663
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 14 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055136 ms
+GFLOPS: 1632.71107966
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054368 ms
+GFLOPS: 1633.32142350
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02073664 ms
+GFLOPS: 1618.12287253
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 15 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056448 ms
+GFLOPS: 1631.66938344
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 16 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02095296 ms
+GFLOPS: 1601.41737588
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053408 ms
+GFLOPS: 1634.08503236
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02073952 ms
+GFLOPS: 1617.89819874
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 17 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02070944 ms
+GFLOPS: 1620.24814859
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 18 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02070976 ms
+GFLOPS: 1620.22308375
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056064 ms
+GFLOPS: 1631.97418301
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02069856 ms
+GFLOPS: 1621.09993971
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 19 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057088 ms
+GFLOPS: 1631.16173556
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 20 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02072928 ms
+GFLOPS: 1618.69748409
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055872 ms
+GFLOPS: 1632.12647762
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02069792 ms
+GFLOPS: 1621.14997857
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 21 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054944 ms
+GFLOPS: 1632.86351184
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 22 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053856 ms
+GFLOPS: 1633.72862236
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056704 ms
+GFLOPS: 1631.46619772
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057024 ms
+GFLOPS: 1631.21239751
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 23 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057568 ms
+GFLOPS: 1630.78120690
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 24 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054944 ms
+GFLOPS: 1632.86351184
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057408 ms
+GFLOPS: 1630.90788240
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02054016 ms
+GFLOPS: 1633.60121202
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 25 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055840 ms
+GFLOPS: 1632.15191212
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 26 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056480 ms
+GFLOPS: 1631.64396399
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02055776 ms
+GFLOPS: 1632.20278348
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056704 ms
+GFLOPS: 1631.46619772
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 27 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02075424 ms
+GFLOPS: 1616.75066238
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 28 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02052992 ms
+GFLOPS: 1634.41609200
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02056672 ms
+GFLOPS: 1631.49161164
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02057120 ms
+GFLOPS: 1631.13633192
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 29 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02052384 ms
+GFLOPS: 1634.90039521
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 VECTORIZED Trial 30 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053984 ms
+GFLOPS: 1633.62684064
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W02 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02053952 ms
+GFLOPS: 1633.65217377
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+===== W05 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01377952 ms
+GFLOPS: 152.19339943
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 1 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01210240 ms
+GFLOPS: 173.28397741
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 2 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01241984 ms
+GFLOPS: 168.85498894
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00768736 ms
+GFLOPS: 272.80522661
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00767424 ms
+GFLOPS: 273.27161890
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 3 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01468544 ms
+GFLOPS: 142.80484735
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 4 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01489344 ms
+GFLOPS: 140.81045457
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00773312 ms
+GFLOPS: 271.19094162
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00690048 ms
+GFLOPS: 303.91392987
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 5 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00713632 ms
+GFLOPS: 293.87023975
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 6 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00744448 ms
+GFLOPS: 281.70564081
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00768480 ms
+GFLOPS: 272.89611219
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00748000 ms
+GFLOPS: 280.36790898
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 7 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01465888 ms
+GFLOPS: 143.06358602
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 8 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00712096 ms
+GFLOPS: 294.50411485
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00752640 ms
+GFLOPS: 278.63945455
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01167584 ms
+GFLOPS: 179.61466785
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 9 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00746592 ms
+GFLOPS: 280.89666315
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 10 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01569888 ms
+GFLOPS: 133.58609058
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00779904 ms
+GFLOPS: 268.89873417
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01558240 ms
+GFLOPS: 134.58465638
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 11 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00704544 ms
+GFLOPS: 297.66090219
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 12 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00761216 ms
+GFLOPS: 275.50025435
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00765568 ms
+GFLOPS: 273.93411830
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00723456 ms
+GFLOPS: 289.87967555
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 13 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00786656 ms
+GFLOPS: 266.59071712
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 14 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00773248 ms
+GFLOPS: 271.21336479
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00721888 ms
+GFLOPS: 290.50932653
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00773120 ms
+GFLOPS: 271.25828761
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 15 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01599488 ms
+GFLOPS: 131.11395361
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 16 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00691328 ms
+GFLOPS: 303.35122623
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00765792 ms
+GFLOPS: 273.85399654
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00860544 ms
+GFLOPS: 243.70072467
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 17 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00736064 ms
+GFLOPS: 284.91435597
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 18 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00795488 ms
+GFLOPS: 263.63088929
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00731840 ms
+GFLOPS: 286.55879844
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00742112 ms
+GFLOPS: 282.59240005
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 19 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01544608 ms
+GFLOPS: 135.77244286
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 20 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00782784 ms
+GFLOPS: 267.90941688
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01334400 ms
+GFLOPS: 157.16065939
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00729760 ms
+GFLOPS: 287.37558781
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 21 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00691104 ms
+GFLOPS: 303.44956117
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 22 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00762144 ms
+GFLOPS: 275.16479446
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01466016 ms
+GFLOPS: 143.05108939
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00722720 ms
+GFLOPS: 290.17489149
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 23 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01325216 ms
+GFLOPS: 158.24981882
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 24 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00723392 ms
+GFLOPS: 289.90533320
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01204544 ms
+GFLOPS: 174.10340479
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00779168 ms
+GFLOPS: 269.15272747
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 25 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00753312 ms
+GFLOPS: 278.39089280
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 26 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00707488 ms
+GFLOPS: 296.42227365
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01188000 ms
+GFLOPS: 176.52795816
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01353856 ms
+GFLOPS: 154.90214732
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 27 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00750048 ms
+GFLOPS: 279.60237476
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 28 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00692576 ms
+GFLOPS: 302.80460908
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00862592 ms
+GFLOPS: 243.12212690
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00723648 ms
+GFLOPS: 289.80276714
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 29 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00758080 ms
+GFLOPS: 276.63993312
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 VECTORIZED Trial 30 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01426112 ms
+GFLOPS: 147.05379824
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01027680 ms
+GFLOPS: 204.06663510
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W08 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260864 ms
+GFLOPS: 1484.14201324
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 1 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263808 ms
+GFLOPS: 1482.21187702
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 2 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02281632 ms
+GFLOPS: 1470.63301371
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261792 ms
+GFLOPS: 1483.53309826
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259296 ms
+GFLOPS: 1485.17202308
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 3 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260800 ms
+GFLOPS: 1484.18407640
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 4 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263712 ms
+GFLOPS: 1482.27480865
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259424 ms
+GFLOPS: 1485.08790954
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02276320 ms
+GFLOPS: 1474.06479960
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 5 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263904 ms
+GFLOPS: 1482.14895074
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 6 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259232 ms
+GFLOPS: 1485.21402220
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02278752 ms
+GFLOPS: 1472.49156667
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02278560 ms
+GFLOPS: 1472.61578972
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 7 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263168 ms
+GFLOPS: 1482.63103406
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 8 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260960 ms
+GFLOPS: 1484.07892297
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02257248 ms
+GFLOPS: 1486.51950467
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259360 ms
+GFLOPS: 1485.12990390
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 9 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261248 ms
+GFLOPS: 1483.88992880
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 10 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02299776 ms
+GFLOPS: 1459.03037205
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02279488 ms
+GFLOPS: 1472.01617380
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02256640 ms
+GFLOPS: 1486.91999183
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 11 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261632 ms
+GFLOPS: 1483.63805217
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 12 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263136 ms
+GFLOPS: 1482.65214457
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02256288 ms
+GFLOPS: 1487.15199023
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259552 ms
+GFLOPS: 1485.00380554
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 13 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261472 ms
+GFLOPS: 1483.74302092
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 14 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259936 ms
+GFLOPS: 1484.75130591
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02276512 ms
+GFLOPS: 1473.94057317
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02257504 ms
+GFLOPS: 1486.35098176
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 15 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02279776 ms
+GFLOPS: 1471.83011903
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 16 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02264256 ms
+GFLOPS: 1481.91863246
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02258560 ms
+GFLOPS: 1485.65607530
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02258816 ms
+GFLOPS: 1485.48762559
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 17 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260768 ms
+GFLOPS: 1484.20510887
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 18 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263712 ms
+GFLOPS: 1482.27480865
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259712 ms
+GFLOPS: 1484.89865832
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02279360 ms
+GFLOPS: 1472.09881308
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 19 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260128 ms
+GFLOPS: 1484.62527182
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 20 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260800 ms
+GFLOPS: 1484.18407640
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02257760 ms
+GFLOPS: 1486.18237444
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02492832 ms
+GFLOPS: 1346.03662548
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 21 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261632 ms
+GFLOPS: 1483.63805217
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 22 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02381312 ms
+GFLOPS: 1409.07336738
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02274528 ms
+GFLOPS: 1475.22618306
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260256 ms
+GFLOPS: 1484.54122020
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 23 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02270208 ms
+GFLOPS: 1478.03342621
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 24 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02262656 ms
+GFLOPS: 1482.96655484
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02258432 ms
+GFLOPS: 1485.74025321
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02285056 ms
+GFLOPS: 1468.42918638
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 25 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02276544 ms
+GFLOPS: 1473.91971001
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 26 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02260864 ms
+GFLOPS: 1484.14201324
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02273792 ms
+GFLOPS: 1475.70365190
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02301376 ms
+GFLOPS: 1458.01599359
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 27 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02264192 ms
+GFLOPS: 1481.96044777
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 28 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02263552 ms
+GFLOPS: 1482.37958458
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02336768 ms
+GFLOPS: 1435.93346878
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259840 ms
+GFLOPS: 1484.81445336
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 29 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02282592 ms
+GFLOPS: 1470.01437826
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 VECTORIZED Trial 30 =====
+
+===== K3 VECTORIZED-B-LOAD FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02259616 ms
+GFLOPS: 1484.96181831
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+===== W08 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02261024 ms
+GFLOPS: 1484.03698802
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
