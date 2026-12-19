@@ -1,0 +1,262 @@
+
+#include <cuda_runtime.h>
+#include <iostream>
+#include <vector>
+#include <cmath>
+#include <cstdlib>
+#include <iomanip>
+#include <algorithm>
+
+#define TILE 16
+
+#define CUDA_CHECK(call)                                      \
+    do {                                                      \
+        cudaError_t err = (call);                             \
+        if (err != cudaSuccess) {                             \
+            std::cerr << "CUDA error: "                       \
+                      << cudaGetErrorString(err) << '\n';     \
+            return 1;                                         \
+        }                                                     \
+    } while (0)
+
+// K2: Shared-memory tiled FP32 GEMM
+// C[M x N] = A[M x K] * B[K x N]
+// All matrices use row-major layout.
+
+__global__ void gemm_tiled_fp32(
+    const float* A,
+    const float* B,
+    float* C,
+    int M,
+    int N,
+    int K)
+{
+    __shared__ float As[TILE][TILE];
+    __shared__ float Bs[TILE][TILE];
+
+    int tx = threadIdx.x;
+    int ty = threadIdx.y;
+
+    int row = blockIdx.y * TILE + ty;
+    int col = blockIdx.x * TILE + tx;
+
+    float sum = 0.0f;
+
+    int numTiles = (K + TILE - 1) / TILE;
+
+    for (int t = 0; t < numTiles; t++) {
+
+        int aCol = t * TILE + tx;
+        int bRow = t * TILE + ty;
+
+        // Cooperatively load A tile
+        if (row < M && aCol < K) {
+            As[ty][tx] = A[row * K + aCol];
+        }
+        else {
+            As[ty][tx] = 0.0f;
+        }
+
+        // Cooperatively load B tile
+        if (bRow < K && col < N) {
+            Bs[ty][tx] = B[bRow * N + col];
+        }
+        else {
+            Bs[ty][tx] = 0.0f;
+        }
+
+        // Ensure all tile loads are complete
+        __syncthreads();
+
+        // Multiply the two shared-memory tiles
+        #pragma unroll
+        for (int k = 0; k < TILE; k++) {
+            sum += As[ty][k] * Bs[k][tx];
+        }
+
+        // Ensure all threads finish before loading next tiles
+        __syncthreads();
+    }
+
+    if (row < M && col < N) {
+        C[row * N + col] = sum;
+    }
+}
+
+// CPU reference implementation
+void cpu_gemm(
+    const std::vector<float>& A,
+    const std::vector<float>& B,
+    std::vector<float>& C,
+    int M,
+    int N,
+    int K)
+{
+    for (int i = 0; i < M; i++) {
+        for (int j = 0; j < N; j++) {
+
+            float sum = 0.0f;
+
+            for (int k = 0; k < K; k++) {
+                sum += A[i * K + k] * B[k * N + j];
+            }
+
+            C[i * N + j] = sum;
+        }
+    }
+}
+
+int main(int argc, char* argv[])
+{
+    if (argc < 4 || argc > 5) {
+        std::cerr
+            << "Usage: gemm_tiled_fp32.exe M N K [iterations]\n";
+        return 1;
+    }
+
+    int M = std::atoi(argv[1]);
+    int N = std::atoi(argv[2]);
+    int K = std::atoi(argv[3]);
+    int iterations = (argc == 5) ? std::atoi(argv[4]) : 100;
+
+    if (M <= 0 || N <= 0 || K <= 0 || iterations <= 0) {
+        std::cerr << "Invalid matrix dimensions or iterations.\n";
+        return 1;
+    }
+
+    size_t sizeA = static_cast<size_t>(M) * K;
+    size_t sizeB = static_cast<size_t>(K) * N;
+    size_t sizeC = static_cast<size_t>(M) * N;
+
+    std::vector<float> A(sizeA);
+    std::vector<float> B(sizeB);
+    std::vector<float> C(sizeC, 0.0f);
+    std::vector<float> C_ref(sizeC, 0.0f);
+
+    // Deterministic input: same pattern as K1
+    for (size_t i = 0; i < sizeA; i++) {
+        A[i] = (static_cast<int>(i % 13) - 6) * 0.1f;
+    }
+
+    for (size_t i = 0; i < sizeB; i++) {
+        B[i] = (static_cast<int>(i % 11) - 5) * 0.1f;
+    }
+
+    float *d_A = nullptr;
+    float *d_B = nullptr;
+    float *d_C = nullptr;
+
+    CUDA_CHECK(cudaMalloc(&d_A, sizeA * sizeof(float)));
+    CUDA_CHECK(cudaMalloc(&d_B, sizeB * sizeof(float)));
+    CUDA_CHECK(cudaMalloc(&d_C, sizeC * sizeof(float)));
+
+    CUDA_CHECK(cudaMemcpy(
+        d_A, A.data(), sizeA * sizeof(float),
+        cudaMemcpyHostToDevice));
+
+    CUDA_CHECK(cudaMemcpy(
+        d_B, B.data(), sizeB * sizeof(float),
+        cudaMemcpyHostToDevice));
+
+    dim3 threads(TILE, TILE);
+    dim3 blocks(
+        (N + TILE - 1) / TILE,
+        (M + TILE - 1) / TILE
+    );
+
+    // Warm-up launches
+    for (int i = 0; i < 10; i++) {
+        gemm_tiled_fp32<<<blocks, threads>>>(
+            d_A, d_B, d_C, M, N, K);
+    }
+
+    CUDA_CHECK(cudaGetLastError());
+    CUDA_CHECK(cudaDeviceSynchronize());
+
+    // CUDA event timing
+    cudaEvent_t start, stop;
+
+    CUDA_CHECK(cudaEventCreate(&start));
+    CUDA_CHECK(cudaEventCreate(&stop));
+
+    CUDA_CHECK(cudaEventRecord(start));
+
+    for (int i = 0; i < iterations; i++) {
+        gemm_tiled_fp32<<<blocks, threads>>>(
+            d_A, d_B, d_C, M, N, K);
+    }
+
+    CUDA_CHECK(cudaEventRecord(stop));
+    CUDA_CHECK(cudaEventSynchronize(stop));
+    CUDA_CHECK(cudaGetLastError());
+
+    float totalMs = 0.0f;
+
+    CUDA_CHECK(cudaEventElapsedTime(
+        &totalMs, start, stop));
+
+    float avgMs = totalMs / iterations;
+
+    CUDA_CHECK(cudaMemcpy(
+        C.data(), d_C, sizeC * sizeof(float),
+        cudaMemcpyDeviceToHost));
+
+    // CPU correctness reference
+    cpu_gemm(A, B, C_ref, M, N, K);
+
+    float maxAbsError = 0.0f;
+    double squaredErrorSum = 0.0;
+
+    for (size_t i = 0; i < sizeC; i++) {
+
+        float error = std::fabs(C[i] - C_ref[i]);
+
+        maxAbsError = std::max(maxAbsError, error);
+        squaredErrorSum +=
+            static_cast<double>(error) * error;
+    }
+
+    double rmsError =
+        std::sqrt(squaredErrorSum / sizeC);
+
+    double operations =
+        2.0 * M * N * K;
+
+    double gflops =
+        operations / (avgMs * 1.0e6);
+
+    bool passed = maxAbsError < 1.0e-3f;
+
+    std::cout << std::fixed << std::setprecision(8);
+
+    std::cout << "\n===== K2 TILED FP32 GEMM =====\n";
+    std::cout << "M: " << M << "\n";
+    std::cout << "N: " << N << "\n";
+    std::cout << "K: " << K << "\n";
+    std::cout << "Iterations: " << iterations << "\n";
+
+    std::cout << "Average GPU time: "
+              << avgMs << " ms\n";
+
+    std::cout << "GFLOPS: "
+              << gflops << "\n";
+
+    std::cout << "Max absolute error: "
+              << maxAbsError << "\n";
+
+    std::cout << "RMS error: "
+              << rmsError << "\n";
+
+    std::cout << "Correctness: "
+              << (passed ? "PASS" : "FAIL") << "\n";
+
+    // Cleanup
+    cudaEventDestroy(start);
+    cudaEventDestroy(stop);
+
+    cudaFree(d_A);
+    cudaFree(d_B);
+    cudaFree(d_C);
+
+    return passed ? 0 : 1;
+}

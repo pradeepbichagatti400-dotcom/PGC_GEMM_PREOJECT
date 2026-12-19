@@ -1,0 +1,1440 @@
+===== W01 CONTROL Trial 1 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00889088 ms
+GFLOPS: 471.75356220
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00874432 ms
+GFLOPS: 479.66040213
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00900448 ms
+GFLOPS: 465.80190131
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 2 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01334944 ms
+GFLOPS: 314.19325575
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 3 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00919808 ms
+GFLOPS: 455.99778252
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01259328 ms
+GFLOPS: 333.05888740
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00897664 ms
+GFLOPS: 467.24653278
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 4 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00957632 ms
+GFLOPS: 437.98704763
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 5 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00885920 ms
+GFLOPS: 473.44051947
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00924192 ms
+GFLOPS: 453.83470276
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00901792 ms
+GFLOPS: 465.10769041
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 6 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00960320 ms
+GFLOPS: 436.76110015
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 7 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00853408 ms
+GFLOPS: 491.47702930
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00837888 ms
+GFLOPS: 500.58050130
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00894592 ms
+GFLOPS: 468.85107402
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 8 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00896992 ms
+GFLOPS: 467.59655366
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 9 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01538720 ms
+GFLOPS: 272.58396910
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00834464 ms
+GFLOPS: 502.63450406
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00847520 ms
+GFLOPS: 494.89143204
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 10 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01443936 ms
+GFLOPS: 290.47713546
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 11 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00919648 ms
+GFLOPS: 456.07711744
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00925888 ms
+GFLOPS: 453.00337332
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00888224 ms
+GFLOPS: 472.21239403
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 12 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00854304 ms
+GFLOPS: 490.96149658
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 13 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00856608 ms
+GFLOPS: 489.64102202
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01382880 ms
+GFLOPS: 303.30209287
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00914016 ms
+GFLOPS: 458.88737505
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 14 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00883616 ms
+GFLOPS: 474.67499973
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 15 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01424704 ms
+GFLOPS: 294.39828879
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00870848 ms
+GFLOPS: 481.63446313
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00837088 ms
+GFLOPS: 501.05890673
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 16 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00863552 ms
+GFLOPS: 485.70369800
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 17 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00892320 ms
+GFLOPS: 470.04482912
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00860064 ms
+GFLOPS: 487.67346919
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00923584 ms
+GFLOPS: 454.13344839
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 18 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00880672 ms
+GFLOPS: 476.26179377
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 19 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00889056 ms
+GFLOPS: 471.77051262
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01243840 ms
+GFLOPS: 337.20607919
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00925088 ms
+GFLOPS: 453.39512573
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 20 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00909824 ms
+GFLOPS: 461.00167940
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 21 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01459136 ms
+GFLOPS: 287.45119485
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00885408 ms
+GFLOPS: 473.71426551
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00862752 ms
+GFLOPS: 486.15407763
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 22 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00845600 ms
+GFLOPS: 496.01512974
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 23 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00936608 ms
+GFLOPS: 447.81850317
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00864736 ms
+GFLOPS: 485.03867594
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01000576 ms
+GFLOPS: 419.18894689
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 24 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00862016 ms
+GFLOPS: 486.56912314
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 25 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00864000 ms
+GFLOPS: 485.45181833
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00864768 ms
+GFLOPS: 485.02070647
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00919744 ms
+GFLOPS: 456.02950394
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 26 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01469088 ms
+GFLOPS: 285.50393689
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 27 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01034624 ms
+GFLOPS: 405.39405910
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00878048 ms
+GFLOPS: 477.68502711
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00927776 ms
+GFLOPS: 452.08153443
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 28 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00891616 ms
+GFLOPS: 470.41595898
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 29 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00882656 ms
+GFLOPS: 475.19127277
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00852608 ms
+GFLOPS: 491.93813081
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.00932736 ms
+GFLOPS: 449.67753211
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W01 CONTROL Trial 30 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01475392 ms
+GFLOPS: 284.28404062
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+===== W05 CONTROL Trial 1 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01442016 ms
+GFLOPS: 145.43194989
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 1 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00703936 ms
+GFLOPS: 297.91800225
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 2 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00732608 ms
+GFLOPS: 286.25840839
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 2 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01646048 ms
+GFLOPS: 127.40527485
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 3 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00751136 ms
+GFLOPS: 279.19737180
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 3 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00740384 ms
+GFLOPS: 283.25194005
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 4 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00688704 ms
+GFLOPS: 304.50701161
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 4 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00765664 ms
+GFLOPS: 273.89978180
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 5 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00745024 ms
+GFLOPS: 281.48783719
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 5 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00746208 ms
+GFLOPS: 281.04120717
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 6 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00710016 ms
+GFLOPS: 295.36685525
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 6 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01458656 ms
+GFLOPS: 143.77290275
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 7 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00741376 ms
+GFLOPS: 282.87293475
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 7 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00769952 ms
+GFLOPS: 272.37438668
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 8 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00733760 ms
+GFLOPS: 285.80898415
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 8 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00742624 ms
+GFLOPS: 282.39755186
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 9 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00758656 ms
+GFLOPS: 276.42988935
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 9 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01122528 ms
+GFLOPS: 186.82403541
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 10 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00778080 ms
+GFLOPS: 269.52910966
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 10 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00687264 ms
+GFLOPS: 305.14501859
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 11 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00759072 ms
+GFLOPS: 276.27840440
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 11 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00762912 ms
+GFLOPS: 274.88780586
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 12 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00755680 ms
+GFLOPS: 277.51851663
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 12 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00682560 ms
+GFLOPS: 307.24799467
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 13 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00690624 ms
+GFLOPS: 303.66046739
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 13 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00729152 ms
+GFLOPS: 287.61520175
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 14 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00841440 ms
+GFLOPS: 249.23370024
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 14 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00739168 ms
+GFLOPS: 283.71790864
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 15 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00708416 ms
+GFLOPS: 296.03398353
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 15 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01288512 ms
+GFLOPS: 162.75766451
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 16 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00725568 ms
+GFLOPS: 289.03590303
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 16 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00756672 ms
+GFLOPS: 277.15468941
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 17 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00775040 ms
+GFLOPS: 270.58629664
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 17 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00743136 ms
+GFLOPS: 282.20298987
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 18 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00744800 ms
+GFLOPS: 281.57250639
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 18 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00710464 ms
+GFLOPS: 295.18061871
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 19 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00759712 ms
+GFLOPS: 276.04565893
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 19 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00737152 ms
+GFLOPS: 284.49384761
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 20 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00764928 ms
+GFLOPS: 274.16333195
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 20 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00698688 ms
+GFLOPS: 300.15573145
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 21 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00762784 ms
+GFLOPS: 274.93392070
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 21 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00761888 ms
+GFLOPS: 275.25724247
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 22 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00723104 ms
+GFLOPS: 290.02080217
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 22 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00751456 ms
+GFLOPS: 279.07847750
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 23 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00761728 ms
+GFLOPS: 275.31507717
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 23 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00719744 ms
+GFLOPS: 291.37470549
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 24 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01486272 ms
+GFLOPS: 141.10149494
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 24 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01452416 ms
+GFLOPS: 144.39059755
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 25 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00730976 ms
+GFLOPS: 286.89751913
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 25 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00726784 ms
+GFLOPS: 288.55231743
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 26 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00801440 ms
+GFLOPS: 261.67300304
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 26 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00717088 ms
+GFLOPS: 292.45393505
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 27 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00709024 ms
+GFLOPS: 295.78010415
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 27 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01325376 ms
+GFLOPS: 158.23071469
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 28 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00763488 ms
+GFLOPS: 274.68041334
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 28 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00756800 ms
+GFLOPS: 277.10782664
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 29 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00732320 ms
+GFLOPS: 286.37098993
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 29 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00738880 ms
+GFLOPS: 283.82850038
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 REGISTER Trial 30 =====
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00765760 ms
+GFLOPS: 273.86543725
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+===== W05 CONTROL Trial 30 =====
+
+===== K2 TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00709760 ms
+GFLOPS: 295.47339830
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS

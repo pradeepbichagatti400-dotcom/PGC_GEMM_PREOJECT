@@ -1,0 +1,3 @@
+Workload,Dimensions,Trials_Per_Kernel,Control_Mean_ms,Register_Mean_ms,Control_Median_ms,Register_Median_ms,Control_CV_Percent,Register_CV_Percent,Control_to_Register_Speedup,Time_Reduction_Percent,All_Trials_Passed
+W01,128x128x128,20,0.00941829,0.00964606,0.0088904,0.0088816,20.6822,21.8249,0.9764,-2.42,YES
+W05,128x128x64,20,0.00824618,0.00909122,0.00747472,0.00753312,22.7319,34.0345,0.907,-10.25,YES

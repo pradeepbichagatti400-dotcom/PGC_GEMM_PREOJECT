@@ -1,0 +1,176 @@
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.01057952 ms
+GFLOPS: 396.45500631
+Max absolute error: 0.00000036
+RMS error: 0.00000011
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.02074752 ms
+GFLOPS: 1617.27435145
+Max absolute error: 0.00000089
+RMS error: 0.00000032
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.12310944 ms
+GFLOPS: 2180.46204577
+Max absolute error: 0.00000167
+RMS error: 0.00000051
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.90090531 ms
+GFLOPS: 2383.69518031
+Max absolute error: 0.00000358
+RMS error: 0.00000140
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.01138144 ms
+GFLOPS: 184.26069328
+Max absolute error: 0.00000021
+RMS error: 0.00000006
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.02099552 ms
+GFLOPS: 1598.17103418
+Max absolute error: 0.00000024
+RMS error: 0.00000011
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.05956832 ms
+GFLOPS: 2253.17298179
+Max absolute error: 0.00000048
+RMS error: 0.00000016
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.02278112 ms
+GFLOPS: 1472.90536375
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.07193472 ms
+GFLOPS: 1865.82673276
+Max absolute error: 0.00000250
+RMS error: 0.00000095
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.12306464 ms
+GFLOPS: 2181.25568718
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.44998688 ms
+GFLOPS: 2386.16253833
+Max absolute error: 0.00000122
+RMS error: 0.00000045
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 3.57195044 ms
+GFLOPS: 2404.83028720
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02280064 ms
+GFLOPS: 91.97776447
+Max absolute error: 0.00000049
+RMS error: 0.00000035
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.02257216 ms
+GFLOPS: 743.27030169
+Max absolute error: 0.00000122
+RMS error: 0.00000044
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.13327743 ms
+GFLOPS: 2014.11036905
+Max absolute error: 0.00000262
+RMS error: 0.00000078
+Correctness: PASS
+
+===== K3 REGISTER-TILED FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.07189600 ms
+GFLOPS: 116.67697510
+Max absolute error: 0.00000179
+RMS error: 0.00000087
+Correctness: PASS
