@@ -1,0 +1,801 @@
+timestamp,workload_id,category,M,N,K,trial,iterations,average_gpu_time_ms,gflops,max_absolute_error,rms_error,correctness,execution_status,return_code,elapsed_seconds,program_output
+2026-12-20T11:18:39,W01,small_square,128,128,128,1,100,0.0145869,287.539,3.57628e-07,1.11135e-07,PASS,PASS,0,0.1443,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.0145869 ms
+GFLOPS: 287.539
+Max absolute error: 3.57628e-07
+RMS error: 1.11135e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W01,small_square,128,128,128,2,100,0.014128,296.879,3.57628e-07,1.11135e-07,PASS,PASS,0,0.1247,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.014128 ms
+GFLOPS: 296.879
+Max absolute error: 3.57628e-07
+RMS error: 1.11135e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W01,small_square,128,128,128,3,100,0.0142688,293.949,3.57628e-07,1.11135e-07,PASS,PASS,0,0.1167,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.0142688 ms
+GFLOPS: 293.949
+Max absolute error: 3.57628e-07
+RMS error: 1.11135e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W01,small_square,128,128,128,4,100,0.0161187,260.213,3.57628e-07,1.11135e-07,PASS,PASS,0,0.1148,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.0161187 ms
+GFLOPS: 260.213
+Max absolute error: 3.57628e-07
+RMS error: 1.11135e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W01,small_square,128,128,128,5,100,0.0130515,321.365,3.57628e-07,1.11135e-07,PASS,PASS,0,0.1135,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 128
+Iterations: 100
+Average GPU time: 0.0130515 ms
+GFLOPS: 321.365
+Max absolute error: 3.57628e-07
+RMS error: 1.11135e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W02,medium_square,256,256,256,1,100,0.0212819,1576.66,8.9407e-07,3.23009e-07,PASS,PASS,0,0.1245,"===== L2 CUTLASS FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.0212819 ms
+GFLOPS: 1576.66
+Max absolute error: 8.9407e-07
+RMS error: 3.23009e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W02,medium_square,256,256,256,2,100,0.020911,1604.63,8.9407e-07,3.23009e-07,PASS,PASS,0,0.1200,"===== L2 CUTLASS FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.020911 ms
+GFLOPS: 1604.63
+Max absolute error: 8.9407e-07
+RMS error: 3.23009e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W02,medium_square,256,256,256,3,100,0.0208918,1606.1,8.9407e-07,3.23009e-07,PASS,PASS,0,0.1281,"===== L2 CUTLASS FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.0208918 ms
+GFLOPS: 1606.1
+Max absolute error: 8.9407e-07
+RMS error: 3.23009e-07
+Correctness: PASS"
+2026-12-20T11:18:40,W02,medium_square,256,256,256,4,100,0.0213043,1575.01,8.9407e-07,3.23009e-07,PASS,PASS,0,0.1224,"===== L2 CUTLASS FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.0213043 ms
+GFLOPS: 1575.01
+Max absolute error: 8.9407e-07
+RMS error: 3.23009e-07
+Correctness: PASS"
+2026-12-20T11:18:41,W02,medium_square,256,256,256,5,100,0.0222035,1511.22,8.9407e-07,3.23009e-07,PASS,PASS,0,0.1333,"===== L2 CUTLASS FP32 GEMM =====
+M: 256
+N: 256
+K: 256
+Iterations: 100
+Average GPU time: 0.0222035 ms
+GFLOPS: 1511.22
+Max absolute error: 8.9407e-07
+RMS error: 3.23009e-07
+Correctness: PASS"
+2026-12-20T11:18:41,W03,large_square,512,512,512,1,100,0.0390042,6882.23,1.66893e-06,5.09133e-07,PASS,PASS,0,0.1930,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.0390042 ms
+GFLOPS: 6882.23
+Max absolute error: 1.66893e-06
+RMS error: 5.09133e-07
+Correctness: PASS"
+2026-12-20T11:18:41,W03,large_square,512,512,512,2,100,0.0391482,6856.91,1.66893e-06,5.09133e-07,PASS,PASS,0,0.1878,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.0391482 ms
+GFLOPS: 6856.91
+Max absolute error: 1.66893e-06
+RMS error: 5.09133e-07
+Correctness: PASS"
+2026-12-20T11:18:41,W03,large_square,512,512,512,3,100,0.0428835,6259.64,1.66893e-06,5.09133e-07,PASS,PASS,0,0.1993,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.0428835 ms
+GFLOPS: 6259.64
+Max absolute error: 1.66893e-06
+RMS error: 5.09133e-07
+Correctness: PASS"
+2026-12-20T11:18:41,W03,large_square,512,512,512,4,100,0.0390832,6868.31,1.66893e-06,5.09133e-07,PASS,PASS,0,0.1901,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.0390832 ms
+GFLOPS: 6868.31
+Max absolute error: 1.66893e-06
+RMS error: 5.09133e-07
+Correctness: PASS"
+2026-12-20T11:18:42,W03,large_square,512,512,512,5,100,0.038969,6888.44,1.66893e-06,5.09133e-07,PASS,PASS,0,0.2354,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 512
+Iterations: 100
+Average GPU time: 0.038969 ms
+GFLOPS: 6888.44
+Max absolute error: 1.66893e-06
+RMS error: 5.09133e-07
+Correctness: PASS"
+2026-12-20T11:18:44,W04,very_large_square,1024,1024,1024,1,100,0.133592,16075,3.57628e-06,1.398e-06,PASS,PASS,0,2.4721,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.133592 ms
+GFLOPS: 16075
+Max absolute error: 3.57628e-06
+RMS error: 1.398e-06
+Correctness: PASS"
+2026-12-20T11:18:46,W04,very_large_square,1024,1024,1024,2,100,0.133652,16067.7,3.57628e-06,1.398e-06,PASS,PASS,0,2.3515,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.133652 ms
+GFLOPS: 16067.7
+Max absolute error: 3.57628e-06
+RMS error: 1.398e-06
+Correctness: PASS"
+2026-12-20T11:18:49,W04,very_large_square,1024,1024,1024,3,100,0.133518,16083.8,3.57628e-06,1.398e-06,PASS,PASS,0,2.3661,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.133518 ms
+GFLOPS: 16083.8
+Max absolute error: 3.57628e-06
+RMS error: 1.398e-06
+Correctness: PASS"
+2026-12-20T11:18:51,W04,very_large_square,1024,1024,1024,4,100,0.133838,16045.4,3.57628e-06,1.398e-06,PASS,PASS,0,2.4013,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.133838 ms
+GFLOPS: 16045.4
+Max absolute error: 3.57628e-06
+RMS error: 1.398e-06
+Correctness: PASS"
+2026-12-20T11:18:53,W04,very_large_square,1024,1024,1024,5,100,0.133449,16092.2,3.57628e-06,1.398e-06,PASS,PASS,0,2.3612,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 1024
+Iterations: 100
+Average GPU time: 0.133449 ms
+GFLOPS: 16092.2
+Max absolute error: 3.57628e-06
+RMS error: 1.398e-06
+Correctness: PASS"
+2026-12-20T11:18:54,W05,attention_qkt,128,128,64,1,100,0.0147888,141.807,2.08616e-07,6.34859e-08,PASS,PASS,0,0.1140,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.0147888 ms
+GFLOPS: 141.807
+Max absolute error: 2.08616e-07
+RMS error: 6.34859e-08
+Correctness: PASS"
+2026-12-20T11:18:54,W05,attention_qkt,128,128,64,2,100,0.00894976,234.325,2.08616e-07,6.34859e-08,PASS,PASS,0,0.1114,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00894976 ms
+GFLOPS: 234.325
+Max absolute error: 2.08616e-07
+RMS error: 6.34859e-08
+Correctness: PASS"
+2026-12-20T11:18:54,W05,attention_qkt,128,128,64,3,100,0.0106653,196.634,2.08616e-07,6.34859e-08,PASS,PASS,0,0.1131,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.0106653 ms
+GFLOPS: 196.634
+Max absolute error: 2.08616e-07
+RMS error: 6.34859e-08
+Correctness: PASS"
+2026-12-20T11:18:54,W05,attention_qkt,128,128,64,4,100,0.0104589,200.514,2.08616e-07,6.34859e-08,PASS,PASS,0,0.1115,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.0104589 ms
+GFLOPS: 200.514
+Max absolute error: 2.08616e-07
+RMS error: 6.34859e-08
+Correctness: PASS"
+2026-12-20T11:18:54,W05,attention_qkt,128,128,64,5,100,0.00911072,230.185,2.08616e-07,6.34859e-08,PASS,PASS,0,0.1111,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 128
+K: 64
+Iterations: 100
+Average GPU time: 0.00911072 ms
+GFLOPS: 230.185
+Max absolute error: 2.08616e-07
+RMS error: 6.34859e-08
+Correctness: PASS"
+2026-12-20T11:18:54,W06,attention_qkt,512,512,64,1,100,0.0100141,3350.73,2.38419e-07,1.05462e-07,PASS,PASS,0,0.1260,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.0100141 ms
+GFLOPS: 3350.73
+Max absolute error: 2.38419e-07
+RMS error: 1.05462e-07
+Correctness: PASS"
+2026-12-20T11:18:54,W06,attention_qkt,512,512,64,2,100,0.0101526,3305,2.38419e-07,1.05462e-07,PASS,PASS,0,0.1213,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.0101526 ms
+GFLOPS: 3305
+Max absolute error: 2.38419e-07
+RMS error: 1.05462e-07
+Correctness: PASS"
+2026-12-20T11:18:54,W06,attention_qkt,512,512,64,3,100,0.0100627,3334.53,2.38419e-07,1.05462e-07,PASS,PASS,0,0.1198,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.0100627 ms
+GFLOPS: 3334.53
+Max absolute error: 2.38419e-07
+RMS error: 1.05462e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W06,attention_qkt,512,512,64,4,100,0.00954752,3514.47,2.38419e-07,1.05462e-07,PASS,PASS,0,0.1195,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.00954752 ms
+GFLOPS: 3514.47
+Max absolute error: 2.38419e-07
+RMS error: 1.05462e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W06,attention_qkt,512,512,64,5,100,0.00949728,3533.06,2.38419e-07,1.05462e-07,PASS,PASS,0,0.1179,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 512
+K: 64
+Iterations: 100
+Average GPU time: 0.00949728 ms
+GFLOPS: 3533.06
+Max absolute error: 2.38419e-07
+RMS error: 1.05462e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W07,attention_qkt,1024,1024,64,1,100,0.0199373,6732,4.76837e-07,1.58456e-07,PASS,PASS,0,0.1578,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.0199373 ms
+GFLOPS: 6732
+Max absolute error: 4.76837e-07
+RMS error: 1.58456e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W07,attention_qkt,1024,1024,64,2,100,0.0145846,9202.68,4.76837e-07,1.58456e-07,PASS,PASS,0,0.1531,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.0145846 ms
+GFLOPS: 9202.68
+Max absolute error: 4.76837e-07
+RMS error: 1.58456e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W07,attention_qkt,1024,1024,64,3,100,0.0154982,8660.19,4.76837e-07,1.58456e-07,PASS,PASS,0,0.1542,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.0154982 ms
+GFLOPS: 8660.19
+Max absolute error: 4.76837e-07
+RMS error: 1.58456e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W07,attention_qkt,1024,1024,64,4,100,0.0159523,8413.68,4.76837e-07,1.58456e-07,PASS,PASS,0,0.1575,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.0159523 ms
+GFLOPS: 8413.68
+Max absolute error: 4.76837e-07
+RMS error: 1.58456e-07
+Correctness: PASS"
+2026-12-20T11:18:55,W07,attention_qkt,1024,1024,64,5,100,0.0198771,6752.37,4.76837e-07,1.58456e-07,PASS,PASS,0,0.1538,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 1024
+K: 64
+Iterations: 100
+Average GPU time: 0.0198771 ms
+GFLOPS: 6752.37
+Max absolute error: 4.76837e-07
+RMS error: 1.58456e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W08,attention_av,512,64,512,1,100,0.0374534,895.897,1.22003e-06,4.52258e-07,PASS,PASS,0,0.1349,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.0374534 ms
+GFLOPS: 895.897
+Max absolute error: 1.22003e-06
+RMS error: 4.52258e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W08,attention_av,512,64,512,2,100,0.0371776,902.544,1.22003e-06,4.52258e-07,PASS,PASS,0,0.1301,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.0371776 ms
+GFLOPS: 902.544
+Max absolute error: 1.22003e-06
+RMS error: 4.52258e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W08,attention_av,512,64,512,3,100,0.0374678,895.553,1.22003e-06,4.52258e-07,PASS,PASS,0,0.1246,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.0374678 ms
+GFLOPS: 895.553
+Max absolute error: 1.22003e-06
+RMS error: 4.52258e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W08,attention_av,512,64,512,4,100,0.0376515,891.184,1.22003e-06,4.52258e-07,PASS,PASS,0,0.1266,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.0376515 ms
+GFLOPS: 891.184
+Max absolute error: 1.22003e-06
+RMS error: 4.52258e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W08,attention_av,512,64,512,5,100,0.0373005,899.571,1.22003e-06,4.52258e-07,PASS,PASS,0,0.1275,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 64
+K: 512
+Iterations: 100
+Average GPU time: 0.0373005 ms
+GFLOPS: 899.571
+Max absolute error: 1.22003e-06
+RMS error: 4.52258e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W09,attention_av,1024,64,1024,1,100,0.0719386,1865.73,2.5034e-06,9.52322e-07,PASS,PASS,0,0.1599,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.0719386 ms
+GFLOPS: 1865.73
+Max absolute error: 2.5034e-06
+RMS error: 9.52322e-07
+Correctness: PASS"
+2026-12-20T11:18:56,W09,attention_av,1024,64,1024,2,100,0.0717891,1869.61,2.5034e-06,9.52322e-07,PASS,PASS,0,0.1599,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717891 ms
+GFLOPS: 1869.61
+Max absolute error: 2.5034e-06
+RMS error: 9.52322e-07
+Correctness: PASS"
+2026-12-20T11:18:57,W09,attention_av,1024,64,1024,3,100,0.0717958,1869.44,2.5034e-06,9.52322e-07,PASS,PASS,0,0.1637,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717958 ms
+GFLOPS: 1869.44
+Max absolute error: 2.5034e-06
+RMS error: 9.52322e-07
+Correctness: PASS"
+2026-12-20T11:18:57,W09,attention_av,1024,64,1024,4,100,0.0717907,1869.57,2.5034e-06,9.52322e-07,PASS,PASS,0,0.1596,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717907 ms
+GFLOPS: 1869.57
+Max absolute error: 2.5034e-06
+RMS error: 9.52322e-07
+Correctness: PASS"
+2026-12-20T11:18:57,W09,attention_av,1024,64,1024,5,100,0.0717696,1870.12,2.5034e-06,9.52322e-07,PASS,PASS,0,0.1591,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 64
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717696 ms
+GFLOPS: 1870.12
+Max absolute error: 2.5034e-06
+RMS error: 9.52322e-07
+Correctness: PASS"
+2026-12-20T11:18:57,W10,ffn_projection,128,2048,512,1,100,0.0391645,6854.05,1.22003e-06,4.51532e-07,PASS,PASS,0,0.3992,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0391645 ms
+GFLOPS: 6854.05
+Max absolute error: 1.22003e-06
+RMS error: 4.51532e-07
+Correctness: PASS"
+2026-12-20T11:18:58,W10,ffn_projection,128,2048,512,2,100,0.0390272,6878.16,1.22003e-06,4.51532e-07,PASS,PASS,0,0.4051,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0390272 ms
+GFLOPS: 6878.16
+Max absolute error: 1.22003e-06
+RMS error: 4.51532e-07
+Correctness: PASS"
+2026-12-20T11:18:58,W10,ffn_projection,128,2048,512,3,100,0.0390022,6882.57,1.22003e-06,4.51532e-07,PASS,PASS,0,0.4021,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0390022 ms
+GFLOPS: 6882.57
+Max absolute error: 1.22003e-06
+RMS error: 4.51532e-07
+Correctness: PASS"
+2026-12-20T11:18:58,W10,ffn_projection,128,2048,512,4,100,0.0390285,6877.94,1.22003e-06,4.51532e-07,PASS,PASS,0,0.3920,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0390285 ms
+GFLOPS: 6877.94
+Max absolute error: 1.22003e-06
+RMS error: 4.51532e-07
+Correctness: PASS"
+2026-12-20T11:18:59,W10,ffn_projection,128,2048,512,5,100,0.0389782,6886.8,1.22003e-06,4.51532e-07,PASS,PASS,0,0.3933,"===== L2 CUTLASS FP32 GEMM =====
+M: 128
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0389782 ms
+GFLOPS: 6886.8
+Max absolute error: 1.22003e-06
+RMS error: 4.51532e-07
+Correctness: PASS"
+2026-12-20T11:19:00,W11,ffn_projection,512,2048,512,1,100,0.0697661,15390.6,1.22003e-06,4.5182e-07,PASS,PASS,0,1.2439,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0697661 ms
+GFLOPS: 15390.6
+Max absolute error: 1.22003e-06
+RMS error: 4.5182e-07
+Correctness: PASS"
+2026-12-20T11:19:01,W11,ffn_projection,512,2048,512,2,100,0.0697693,15389.9,1.22003e-06,4.5182e-07,PASS,PASS,0,1.2957,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0697693 ms
+GFLOPS: 15389.9
+Max absolute error: 1.22003e-06
+RMS error: 4.5182e-07
+Correctness: PASS"
+2026-12-20T11:19:03,W11,ffn_projection,512,2048,512,3,100,0.0697702,15389.7,1.22003e-06,4.5182e-07,PASS,PASS,0,1.2344,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0697702 ms
+GFLOPS: 15389.7
+Max absolute error: 1.22003e-06
+RMS error: 4.5182e-07
+Correctness: PASS"
+2026-12-20T11:19:04,W11,ffn_projection,512,2048,512,4,100,0.0698704,15367.6,1.22003e-06,4.5182e-07,PASS,PASS,0,1.2156,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0698704 ms
+GFLOPS: 15367.6
+Max absolute error: 1.22003e-06
+RMS error: 4.5182e-07
+Correctness: PASS"
+2026-12-20T11:19:05,W11,ffn_projection,512,2048,512,5,100,0.0701658,15302.9,1.22003e-06,4.5182e-07,PASS,PASS,0,1.2253,"===== L2 CUTLASS FP32 GEMM =====
+M: 512
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0701658 ms
+GFLOPS: 15302.9
+Max absolute error: 1.22003e-06
+RMS error: 4.5182e-07
+Correctness: PASS"
+2026-12-20T11:19:27,W12,ffn_projection,1024,4096,1024,1,100,0.547305,15695,2.6226e-06,7.81879e-07,PASS,PASS,0,22.2025,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.547305 ms
+GFLOPS: 15695
+Max absolute error: 2.6226e-06
+RMS error: 7.81879e-07
+Correctness: PASS"
+2026-12-20T11:19:51,W12,ffn_projection,1024,4096,1024,2,100,0.583918,14710.9,2.6226e-06,7.81879e-07,PASS,PASS,0,23.6109,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.583918 ms
+GFLOPS: 14710.9
+Max absolute error: 2.6226e-06
+RMS error: 7.81879e-07
+Correctness: PASS"
+2026-12-20T11:20:14,W12,ffn_projection,1024,4096,1024,3,100,0.557982,15394.7,2.6226e-06,7.81879e-07,PASS,PASS,0,23.1359,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.557982 ms
+GFLOPS: 15394.7
+Max absolute error: 2.6226e-06
+RMS error: 7.81879e-07
+Correctness: PASS"
+2026-12-20T11:20:38,W12,ffn_projection,1024,4096,1024,4,100,0.544783,15767.6,2.6226e-06,7.81879e-07,PASS,PASS,0,23.8754,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.544783 ms
+GFLOPS: 15767.6
+Max absolute error: 2.6226e-06
+RMS error: 7.81879e-07
+Correctness: PASS"
+2026-12-20T11:21:01,W12,ffn_projection,1024,4096,1024,5,100,0.55623,15443.1,2.6226e-06,7.81879e-07,PASS,PASS,0,23.1460,"===== L2 CUTLASS FP32 GEMM =====
+M: 1024
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.55623 ms
+GFLOPS: 15443.1
+Max absolute error: 2.6226e-06
+RMS error: 7.81879e-07
+Correctness: PASS"
+2026-12-20T11:21:01,W13,decode_style,1,2048,512,1,100,0.037153,56.4464,4.91738e-07,3.5276e-07,PASS,PASS,0,0.1531,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.037153 ms
+GFLOPS: 56.4464
+Max absolute error: 4.91738e-07
+RMS error: 3.5276e-07
+Correctness: PASS"
+2026-12-20T11:21:01,W13,decode_style,1,2048,512,2,100,0.0372672,56.2734,4.91738e-07,3.5276e-07,PASS,PASS,0,0.1180,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0372672 ms
+GFLOPS: 56.2734
+Max absolute error: 4.91738e-07
+RMS error: 3.5276e-07
+Correctness: PASS"
+2026-12-20T11:21:01,W13,decode_style,1,2048,512,3,100,0.0372938,56.2333,4.91738e-07,3.5276e-07,PASS,PASS,0,0.1237,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0372938 ms
+GFLOPS: 56.2333
+Max absolute error: 4.91738e-07
+RMS error: 3.5276e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W13,decode_style,1,2048,512,4,100,0.0370339,56.6279,4.91738e-07,3.5276e-07,PASS,PASS,0,0.1200,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0370339 ms
+GFLOPS: 56.6279
+Max absolute error: 4.91738e-07
+RMS error: 3.5276e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W13,decode_style,1,2048,512,5,100,0.0370288,56.6357,4.91738e-07,3.5276e-07,PASS,PASS,0,0.1240,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0370288 ms
+GFLOPS: 56.6357
+Max absolute error: 4.91738e-07
+RMS error: 3.5276e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W14,decode_style,8,2048,512,1,100,0.0370995,452.222,1.22003e-06,4.4213e-07,PASS,PASS,0,0.1406,"===== L2 CUTLASS FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0370995 ms
+GFLOPS: 452.222
+Max absolute error: 1.22003e-06
+RMS error: 4.4213e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W14,decode_style,8,2048,512,2,100,0.0370144,453.262,1.22003e-06,4.4213e-07,PASS,PASS,0,0.1365,"===== L2 CUTLASS FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0370144 ms
+GFLOPS: 453.262
+Max absolute error: 1.22003e-06
+RMS error: 4.4213e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W14,decode_style,8,2048,512,3,100,0.0372269,450.675,1.22003e-06,4.4213e-07,PASS,PASS,0,0.1426,"===== L2 CUTLASS FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0372269 ms
+GFLOPS: 450.675
+Max absolute error: 1.22003e-06
+RMS error: 4.4213e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W14,decode_style,8,2048,512,4,100,0.0372368,450.555,1.22003e-06,4.4213e-07,PASS,PASS,0,0.1404,"===== L2 CUTLASS FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.0372368 ms
+GFLOPS: 450.555
+Max absolute error: 1.22003e-06
+RMS error: 4.4213e-07
+Correctness: PASS"
+2026-12-20T11:21:02,W14,decode_style,8,2048,512,5,100,0.037169,451.377,1.22003e-06,4.4213e-07,PASS,PASS,0,0.1366,"===== L2 CUTLASS FP32 GEMM =====
+M: 8
+N: 2048
+K: 512
+Iterations: 100
+Average GPU time: 0.037169 ms
+GFLOPS: 451.377
+Max absolute error: 1.22003e-06
+RMS error: 4.4213e-07
+Correctness: PASS"
+2026-12-20T11:21:03,W15,decode_style,32,4096,1024,1,100,0.0716826,3744.78,2.6226e-06,7.84338e-07,PASS,PASS,0,0.9478,"===== L2 CUTLASS FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0716826 ms
+GFLOPS: 3744.78
+Max absolute error: 2.6226e-06
+RMS error: 7.84338e-07
+Correctness: PASS"
+2026-12-20T11:21:04,W15,decode_style,32,4096,1024,2,100,0.071705,3743.61,2.6226e-06,7.84338e-07,PASS,PASS,0,0.8663,"===== L2 CUTLASS FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.071705 ms
+GFLOPS: 3743.61
+Max absolute error: 2.6226e-06
+RMS error: 7.84338e-07
+Correctness: PASS"
+2026-12-20T11:21:05,W15,decode_style,32,4096,1024,3,100,0.0717203,3742.81,2.6226e-06,7.84338e-07,PASS,PASS,0,0.8591,"===== L2 CUTLASS FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717203 ms
+GFLOPS: 3742.81
+Max absolute error: 2.6226e-06
+RMS error: 7.84338e-07
+Correctness: PASS"
+2026-12-20T11:21:06,W15,decode_style,32,4096,1024,4,100,0.0718234,3737.44,2.6226e-06,7.84338e-07,PASS,PASS,0,0.7504,"===== L2 CUTLASS FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0718234 ms
+GFLOPS: 3737.44
+Max absolute error: 2.6226e-06
+RMS error: 7.84338e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W15,decode_style,32,4096,1024,5,100,0.0717293,3742.34,2.6226e-06,7.84338e-07,PASS,PASS,0,0.7261,"===== L2 CUTLASS FP32 GEMM =====
+M: 32
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717293 ms
+GFLOPS: 3742.34
+Max absolute error: 2.6226e-06
+RMS error: 7.84338e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W16,decode_style,1,4096,1024,1,100,0.0717168,116.969,1.78814e-06,8.66057e-07,PASS,PASS,0,0.1678,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717168 ms
+GFLOPS: 116.969
+Max absolute error: 1.78814e-06
+RMS error: 8.66057e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W16,decode_style,1,4096,1024,2,100,0.0717101,116.979,1.78814e-06,8.66057e-07,PASS,PASS,0,0.1559,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717101 ms
+GFLOPS: 116.979
+Max absolute error: 1.78814e-06
+RMS error: 8.66057e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W16,decode_style,1,4096,1024,3,100,0.0717277,116.951,1.78814e-06,8.66057e-07,PASS,PASS,0,0.1585,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717277 ms
+GFLOPS: 116.951
+Max absolute error: 1.78814e-06
+RMS error: 8.66057e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W16,decode_style,1,4096,1024,4,100,0.0717046,116.988,1.78814e-06,8.66057e-07,PASS,PASS,0,0.1605,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0717046 ms
+GFLOPS: 116.988
+Max absolute error: 1.78814e-06
+RMS error: 8.66057e-07
+Correctness: PASS"
+2026-12-20T11:21:07,W16,decode_style,1,4096,1024,5,100,0.0719072,116.659,1.78814e-06,8.66057e-07,PASS,PASS,0,0.1619,"===== L2 CUTLASS FP32 GEMM =====
+M: 1
+N: 4096
+K: 1024
+Iterations: 100
+Average GPU time: 0.0719072 ms
+GFLOPS: 116.659
+Max absolute error: 1.78814e-06
+RMS error: 8.66057e-07
+Correctness: PASS"

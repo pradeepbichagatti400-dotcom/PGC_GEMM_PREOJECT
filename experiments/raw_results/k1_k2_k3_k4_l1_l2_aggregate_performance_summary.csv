@@ -1,0 +1,7 @@
+implementation,workloads_analyzed,geometric_mean_speedup_vs_K1,arithmetic_mean_speedup_vs_K1,median_speedup_vs_K1,faster_than_K1,slower_than_K1,approximately_equal_to_K1,fastest_workload_count
+K1,16,1.0,1.0,1.0,0,0,0,1
+K2,16,1.112378,1.157735,1.31871,11,5,0,0
+K3,16,1.250019,1.308107,1.473488,12,4,0,1
+K4,16,2.534979,3.128387,3.252461,14,2,0,3
+L1,16,2.919218,4.095715,3.191231,14,2,0,7
+L2,16,2.056118,3.614631,2.117325,10,6,0,4
