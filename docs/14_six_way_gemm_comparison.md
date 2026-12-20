@@ -1,8 +1,8 @@
-\# Six-Way GEMM Performance Comparison
+# Six-Way GEMM Performance Comparison
 
 
 
-\## 1. Objective
+## 1. Objective
 
 
 
@@ -14,7 +14,7 @@ The objective is to evaluate execution time, computational throughput, numerical
 
 
 
-\## 2. Implementations
+## 2. Implementations
 
 
 
@@ -40,27 +40,27 @@ K1 is used as the reference implementation for relative speedup calculations.
 
 
 
-\## 3. Experimental Methodology
+## 3. Experimental Methodology
 
 
 
-\- Workloads: 16 fixed matrix shapes from `experiments/configs/workloads.csv`.
+- Workloads: 16 fixed matrix shapes from `experiments/configs/workloads.csv`.
 
-\- Implementations: K1, K2, K3, K4, L1 and L2.
+- Implementations: K1, K2, K3, K4, L1 and L2.
 
-\- Repeated measurements: Five trials per workload and implementation.
+- Repeated measurements: Five trials per workload and implementation.
 
-\- Total measurements: 16 × 6 × 5 = 480.
+- Total measurements: 16 x 6 x 5 = 480.
 
-\- GEMM execution timing is measured on the GPU.
+- GEMM execution timing is measured on the GPU.
 
-\- Correctness is checked against CPU reference results.
+- Correctness is checked against CPU reference results.
 
-\- Performance metrics include average execution time, GFLOPS and speedup relative to K1.
+- Performance metrics include average execution time, GFLOPS and speedup relative to K1.
 
-\- Numerical metrics include maximum absolute error and RMS error.
+- Numerical metrics include maximum absolute error and RMS error.
 
-\- Timing stability is evaluated using the coefficient of variation (CV).
+- Timing stability is evaluated using the coefficient of variation (CV).
 
 
 
@@ -68,7 +68,7 @@ The consolidated comparison uses the five-trial statistical summaries. These are
 
 
 
-\## 4. Aggregate Results
+## 4. Aggregate Results
 
 
 
@@ -80,17 +80,17 @@ Geometric mean speedup relative to K1:
 
 |---|---:|---:|---:|---:|
 
-| K1 | 1.000× | 0 | 0 | 1 |
+| K1 | 1.000x | 0 | 0 | 1 |
 
-| K2 | 1.112× | 11 | 5 | 0 |
+| K2 | 1.112x | 11 | 5 | 0 |
 
-| K3 | 1.250× | 12 | 4 | 1 |
+| K3 | 1.250x | 12 | 4 | 1 |
 
-| K4 | 2.535× | 14 | 2 | 3 |
+| K4 | 2.535x | 14 | 2 | 3 |
 
-| L1 | 2.919× | 14 | 2 | 7 |
+| L1 | 2.919x | 14 | 2 | 7 |
 
-| L2 | 2.056× | 10 | 6 | 4 |
+| L2 | 2.056x | 10 | 6 | 4 |
 
 
 
@@ -98,19 +98,19 @@ The geometric mean summarizes per-workload speedup ratios. It should not be inte
 
 
 
-\## 5. Workload-Category Observations
+## 5. Workload-Category Observations
 
 
 
-\- \*\*Attention QKᵀ:\*\* CUTLASS achieved the highest observed category geometric mean speedup at approximately 2.192× relative to K1.
+- **Attention QK-transpose:** CUTLASS achieved the highest observed category geometric mean speedup at approximately 2.192x relative to K1.
 
-\- \*\*Attention AV:\*\* K4 achieved approximately 2.866×.
+- **Attention AV:** K4 achieved approximately 2.866x.
 
-\- \*\*FFN projections:\*\* CUTLASS and cuBLAS achieved approximately 7.956× and 7.881× respectively.
+- **FFN projections:** CUTLASS and cuBLAS achieved approximately 7.956x and 7.881x respectively.
 
-\- \*\*Decode-style workloads:\*\* cuBLAS achieved approximately 2.364×.
+- **Decode-style workloads:** cuBLAS achieved approximately 2.364x.
 
-\- \*\*Square workloads:\*\* The observed fastest implementation varied by matrix size. K1 was fastest for W01, K4 for W02, cuBLAS for W03, and CUTLASS for W04.
+- **Square workloads:** The observed fastest implementation varied by matrix size. K1 was fastest for W01, K4 for W02, cuBLAS for W03, and CUTLASS for W04.
 
 
 
@@ -118,7 +118,7 @@ Categories containing only one workload represent individual observations and sh
 
 
 
-\## 6. Numerical Accuracy
+## 6. Numerical Accuracy
 
 
 
@@ -138,7 +138,7 @@ Maximum absolute error and RMS error are recorded in the consolidated CSV and vi
 
 
 
-\## 7. Timing Stability and Limitations
+## 7. Timing Stability and Limitations
 
 
 
@@ -150,7 +150,7 @@ The five-trial aggregate comparison is descriptive. It does not establish statis
 
 
 
-A separate 30-pair K3-versus-K4 experiment was conducted for W01, W02, W05 and W06. That paired analysis is documented separately in `11\_k3\_fp32\_vs\_k4\_tf32\_paired\_statistical\_analysis.md`.
+A separate 30-pair K3-versus-K4 experiment was conducted for W01, W02, W05 and W06. That paired analysis is documented separately in `11_k3_fp32_vs_k4_tf32_paired_statistical_analysis.md`.
 
 
 
@@ -158,7 +158,7 @@ The results apply to the tested GPU, software environment, kernel configurations
 
 
 
-\## 8. Conclusion
+## 8. Conclusion
 
 
 
@@ -174,24 +174,24 @@ The findings motivate further investigation into workload-aware implementation s
 
 
 
-\## 9. Reproducibility Artifacts
+## 9. Reproducibility Artifacts
 
 
 
-\- Workload specification: `experiments/configs/workloads.csv`
+- Workload specification: `experiments/configs/workloads.csv`
 
-\- Six-way comparison: `experiments/raw\_results/k1\_k2\_k3\_k4\_l1\_l2\_six\_way\_comparison.csv`
+- Six-way comparison: `experiments/raw_results/k1_k2_k3_k4_l1_l2_six_way_comparison.csv`
 
-\- Aggregate summary: `experiments/raw\_results/k1\_k2\_k3\_k4\_l1\_l2\_aggregate\_performance\_summary.csv`
+- Aggregate summary: `experiments/raw_results/k1_k2_k3_k4_l1_l2_aggregate_performance_summary.csv`
 
-\- Category summary: `experiments/raw\_results/k1\_k2\_k3\_k4\_l1\_l2\_category\_performance\_summary.csv`
+- Category summary: `experiments/raw_results/k1_k2_k3_k4_l1_l2_category_performance_summary.csv`
 
-\- Graphs: `experiments/graphs/six\_way/`
+- Graphs: `experiments/graphs/six_way/`
 
-\- Comparison script: `analyze\_k1\_k2\_k3\_k4\_l1\_l2\_six\_way\_comparison.py`
+- Comparison script: `analyze_k1_k2_k3_k4_l1_l2_six_way_comparison.py`
 
-\- Aggregate analysis script: `analyze\_k1\_k2\_k3\_k4\_l1\_l2\_aggregate\_performance.py`
+- Aggregate analysis script: `analyze_k1_k2_k3_k4_l1_l2_aggregate_performance.py`
 
-\- Graph generation script: `generate\_k1\_k2\_k3\_k4\_l1\_l2\_six\_way\_research\_graphs.py`
+- Graph generation script: `generate_k1_k2_k3_k4_l1_l2_six_way_research_graphs.py`
 
-\- CUTLASS dependency: NVIDIA CUTLASS v4.8.1, recorded as a Git submodule.
+- CUTLASS dependency: NVIDIA CUTLASS v4.8.1, recorded as a Git submodule.
